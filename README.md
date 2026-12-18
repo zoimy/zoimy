@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/hero-hacker.svg" alt="zoimy Hacker Setup" width="100%"/>
+  <img src="./assets/hero-sakura.svg" alt="zoimy Profile Banner" width="100%"/>
 </p>
 
 <p align="center">
-  <sub>Live hacker rig: center terminal scrolls my latest commits, the shelf stacks my top languages, and the window + clock track real weather &amp; time in CHISINAU.</sub>
+  <sub>16-bit sakura terminal: live commits scroll in the twilight HUD, petals drift across Mt. Fuji, and the badge tracks weather &amp; time in CHISINAU.</sub>
 </p>
 
 <p align="center">
